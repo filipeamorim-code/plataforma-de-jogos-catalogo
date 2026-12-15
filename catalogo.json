@@ -539,6 +539,7 @@
 "call-of-duty-modern-warfare-remastered-4658eb36.jpg": "4a611279895b30a2ff1fb944959200d997a2901b81050d44783bb959978d9c93",
 "call-of-duty-vanguard-3bb8a026.jpg": "4de35f5bbf02f2ae8eb6b9e6886c9b981a6ff7db8b805233d0d1e5176d3853c9",
 "call-of-duty-world-at-war-final-fronts-0710fa45.jpg": "6ca83820235eaf49fef72828b529779f0c064cce72b60686ed01f953006d5167",
+"call-of-duty-world-at-war-final-fronts-2-0710fa45.jpg": "6ca83820235eaf49fef72828b529779f0c064cce72b60686ed01f953006d5167",
 "call-of-duty-wwii-b25efd6d.jpg": "cf6ff51cb53c92950d18a2196fdd425951a9dcbbb071cb5bcadb6101f8065d74",
 "capcom-classics-collection-5ca75983.jpg": "6b84a60bc78ebb114b23772f109ebc31fbc268602be7bcbbdc3f5c1085111884",
 "capcom-classics-collection-vol-2-e20fe60b.jpg": "314b99255fe3150f65fc6851fffe2ca5daac650e8af211f5d4feb2f01eed6ac1",
@@ -1212,6 +1213,7 @@
 "ferrari-f355-challenge-613698d5.jpg": "1185112ae4029676539c1b57cdd2a86ca3bd11a086e69bf7d14f46b0caadfb3c",
 "fifa-06-soccer-87101002.jpg": "8cb53e607cb1c45cf73a22bd88bb2864237a5d820953ea7599f7da8561552410",
 "fifa-07-soccer-e4381f95.jpg": "9cef0a2d1418d6563bdf60f05093fd766e0e8bac18a92c0ce30e6d75b155c261",
+"fifa-08-0a24cb18.jpg": "cd2263984b858455f12a46d8238fce936e6ef7162fe18360b1bb48d024a3d831",
 "fifa-08-soccer-cab4166f.jpg": "234d273cacee5655a0e7f88e98db24e5f64535e3a06b7b837ab43e86c9f23809",
 "fifa-15-0dce965e.jpg": "0e2c99656250207b31124cc64998a89c7c41ab32433990ee6936d8e317795491",
 "fifa-16-e83e07c9.jpg": "de78407b27ef5ef1db09868ac071321dbbe91bfd9c46f3e74fde412135ecb929",
@@ -8667,5 +8669,7 @@
 {"id":"shadow-of-the-colossus-2","nome":"Shadow of the Colossus","plataforma":"PS2","origem":"https://drive.google.com/file/d/1Ikk8-u3Lhw4oynVkImAQYB04cToFQ00R/view","capa":"shadow-of-the-colossus-2-a9f556e8.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","tags":["ptbr","dublado"],"steam_appid":0,"steam_nome":"Shadow of the Colossus"},
 {"id":"up","nome":"UP","plataforma":"PS2","origem":"https://drive.google.com/file/d/1UGZK_I6ZvyB_CiuSSclc00U3lUxPnebz/view","capa":"up-bcd837f9.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","tags":["ptbr"],"steam_appid":0,"steam_nome":"UP"},
 {"id":"pandemonium-2-2","nome":"Pandemonium 2","plataforma":"PS1","origem":"https://drive.google.com/file/d/1bwQowPp82ED86pvNIumpqLjJlqCu2UJg/view","capa":"pandemonium-2-2-4ec4b3e0.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","steam_appid":0,"steam_nome":"Pandemonium 2"},
-{"id":"pandemonium-3","nome":"Pandemonium","plataforma":"PS1","origem":"https://drive.google.com/file/d/1YmauldwTfkVd_QWkzwidIyh442N2us7K/view","capa":"pandemonium-3-fca94d05.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","steam_appid":243020,"steam_nome":"Pandemonium"}
+{"id":"pandemonium-3","nome":"Pandemonium","plataforma":"PS1","origem":"https://drive.google.com/file/d/1YmauldwTfkVd_QWkzwidIyh442N2us7K/view","capa":"pandemonium-3-fca94d05.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","steam_appid":243020,"steam_nome":"Pandemonium"},
+{"id":"call-of-duty-world-at-war-final-fronts-2","nome":"Call of Duty: World at War - Final Fronts","plataforma":"PS2","origem":"https://drive.google.com/file/d/1-f1k9bC674ggRqyfX2XzLESdPOap-mVW/view","capa":"call-of-duty-world-at-war-final-fronts-2-0710fa45.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","tags":["ptbr"],"steam_appid":0,"steam_nome":"Call of Duty: World at War - Final Fronts"},
+{"id":"fifa-08","nome":"FIFA 08","plataforma":"PS2","origem":"https://drive.google.com/file/d/12xRiOn0J_VoYs4Usysw09a3RmAlSsAQ1/view","capa":"fifa-08-0a24cb18.jpg","ano":"","genero":"","trailer":"","executavel":"","sha256":"","tags":["ptbr"],"steam_appid":0,"steam_nome":"FIFA 08"}
 ]}
